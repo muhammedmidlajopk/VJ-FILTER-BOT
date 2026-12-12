@@ -110,6 +110,11 @@ Join My <a href='https://telegram.me/vj_bots'>Update Channel</a> For More Update
 
 ## Variables
 
+For local deployment, copy `.env.example` to `.env` and fill in the required
+Telegram and MongoDB values. The application loads `.env` automatically when
+`bot.py` starts. On hosted platforms, add the same values as environment
+variables in the service settings; do not upload `.env` or commit real tokens.
+
 ### Required Variables
 * <b>`BOT_TOKEN`: Create a bot using [@BotFather](https://telegram.dog/BotFather), and get the Telegram API token.
 * `API_ID`: Get this value from [telegram.org](https://my.telegram.org/apps)
