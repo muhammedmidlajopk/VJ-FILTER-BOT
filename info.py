@@ -33,7 +33,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', "")
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
-PICS = (environ.get('PICS', 'https://graph.org/file/ce1723991756e48c35aa1.jpg')).split()
+PICS = (environ.get('PICS', 'https://avatars.githubusercontent.com/u/144878496?v=4&size=500')).split()
 
 
 # Admins & Users
@@ -104,10 +104,10 @@ PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '') # Public Channel Us
 
 
 # Links
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/vj_bot_disscussion')
-CHNL_LNK = environ.get('CHNL_LNK', 'https://t.me/vj_bots')
-SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'vj_bot_disscussion') # Support Chat Link Without https:// or @
-OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/kingvj01')
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/+Up3RcH-JlthmYTI1')
+CHNL_LNK = environ.get('CHNL_LNK', 'https://t.me/+wukYpHj6FUplYjQ1')
+SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+gK7ZPCvSAtFkM2I1') # Support Chat Link Without https:// or @
+OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/midl_j')
 
 # True Or False
 AI_SPELL_CHECK = env_bool('AI_SPELL_CHECK', True)
